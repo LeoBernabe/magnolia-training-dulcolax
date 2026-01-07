@@ -1,0 +1,4 @@
+title: content-block
+dialog: dulcolax:components/content-block
+templateScript: /dulcolax/templates/components/content-block.ftl
+renderType: freemarker

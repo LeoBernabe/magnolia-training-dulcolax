@@ -1,0 +1,12 @@
+form:
+  properties:
+    heading:
+      $type: textField
+      label: Heading
+      i18n: true
+      required: true
+
+    description:
+      $type: richTextField
+      label: Description
+      i18n: true

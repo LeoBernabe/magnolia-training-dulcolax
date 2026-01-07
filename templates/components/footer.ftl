@@ -1,0 +1,3 @@
+<footer class="footer">
+  <p>${content.copyright!}</p>
+</footer>

@@ -1,0 +1,10 @@
+form:
+  properties:
+    title:
+      $type: textField
+      i18n: true
+      label: Title
+    body:
+      $type: richTextField
+      i18n: true
+      label: Body

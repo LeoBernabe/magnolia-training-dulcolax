@@ -1,0 +1,6 @@
+form:
+  properties:
+    copyright:
+      $type: textField
+      i18n: true
+      label: Copyright

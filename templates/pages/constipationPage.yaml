@@ -1,0 +1,19 @@
+title: What Is Constipation Page
+renderType: freemarker
+templateScript: /dulcolax/templates/pages/constipationPage.ftl
+dialog: dulcolax:pages/constipationPage
+visible: true
+type: page
+areas:
+  hero:
+    availableComponents:
+      hero:
+        id: dulcolax:components/hero
+  content:
+    availableComponents:
+      content-block:
+        id: dulcolax:components/content-block
+  footer:
+    availableComponents:
+      footer:
+        id: dulcolax:components/footer

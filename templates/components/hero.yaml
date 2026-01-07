@@ -1,0 +1,4 @@
+title: hero
+dialog: dulcolax:components/hero
+templateScript: /dulcolax/templates/components/hero.ftl
+renderType: freemarker

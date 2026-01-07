@@ -1,0 +1,4 @@
+title: footer
+dialog: dulcolax:components/footer
+templateScript: /dulcolax/templates/components/footer.ftl
+renderType: freemarker
